@@ -35,7 +35,7 @@ Currently working on **MERN stack development, and Data Structures & Algorithms*
 **Backend**
 
 * Node.js 
-* Express.js 
+* Express.js (learning) 
 
 **Database**
 
