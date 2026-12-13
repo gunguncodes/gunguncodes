@@ -74,7 +74,10 @@ Key features:
  - dynamic incident updates
 
  ### Mirror  
-
+  Mirror is a resume Analysis and Revision Tool
+  - Reviews a resume the way an ATS, a recruiter, and a technical hiring manager would, and reports on keyword match, technical credibility, project strength,        and first impression.
+  - Rewrites the resume while keeping the original facts, and shows the original and revised versions side by side.
+  - Interview check that lists the resume claims an interviewer is likely to ask about. 
 
 ---
 
