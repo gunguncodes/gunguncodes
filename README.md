@@ -1,6 +1,6 @@
 # Gungun Kumari
 
-**B.Tech Computer Science Student | MERN Stack Learner | DSA Practice**
+**B.Tech Computer Science Student | MERN Stack Learner 
 
 I’m a Computer Science student focused on developing strong software engineering fundamentals and building real-world web applications.
 
