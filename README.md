@@ -1,108 +1,172 @@
-# Gungun Kumari
+# `> Gungun Kumari`
 
-**B.Tech Computer Science Student | MERN Stack Learner 
+### `Computer Science Student | Aspiring Software Engineer`
 
-I’m a Computer Science student focused on developing strong software engineering fundamentals and building real-world web applications.
+```bash
+$ whoami
+Gungun Kumari
+B.Tech CSE (AI & Data Science)
+Aspiring Software Engineer
+India
+```
 
-Currently working on **MERN stack development, and Data Structures & Algorithms**, while building projects that improve my understanding of clean code, debugging, and scalable development.
+I’m a Computer Science undergraduate interested in software engineering, problem-solving and building practical applications.
+
+My current focus is strengthening my foundation in **Data Structures & Algorithms using C++**, understanding core computer science concepts, and developing full-stack applications.
+
+I enjoy taking ideas from concept to implementation, experimenting with technologies and learning by building.
 
 ---
 
-##  Current Focus
-
-* MERN Stack Development
-* Data Structures & Algorithms
-* Building real-world projects
-
----
-
-##  Tech Stack
+## `> ./tech-stack.sh`
 
 **Languages**
 
-* JavaScript
-* C++
-* C
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Frontend**
+**Frontend Development**
 
-* HTML
-* CSS
-* JavaScript
-* React
-* Tailwind CSS
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend**
+**Backend & Database**
 
-* Node.js 
-* Express.js (learning) 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Database**
-
-* MongoDB (learning)
+*Currently learning and developing practical experience with Node.js, Express.js and MongoDB.*
 
 **Tools**
 
-* Git
-* GitHub
-* VS Code
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ---
 
-##  Projects
+## `> ls ./projects`
 
-### Event Management Website
+### 01. AgniLoop
 
-A web application designed to showcase and manage different events such as weddings, celebrations, and custom functions.
+**Forest-Fire Operations & Decision-Support Console**
 
-Key features:
+A forest-fire operations console designed to turn satellite fire alerts into actionable field-response recommendations.
 
-* Event showcase page
-* Custom event inquiry form
-* Clean and responsive UI
-* Structured frontend architecture
+**Key implementations:**
+- Incident detection and spatial clustering.
+- Explainable, weighted priority scoring.
+- Ground-verification workflow.
+- Dynamic incident updates and response queue.
+- Fire spread-risk simulation.
+- Dispatch recommendations.
 
-### Devpath
-  DevPath is a personalized career roadmap platform for CS students that helps them understand where they currently stand and what they should learn next. It turns confusing career preparation into a clear, structured journey with personalized milestones and daily missions.
+**Built with:** React, JavaScript, Vite, Tailwind CSS, React Leaflet, Leaflet.
 
-### AgniLoop
- AgniLoop is an operational intelligence and decision-support layer using:
- - spatial clustering
- - weighted prioritization
- - environmental risk signals
- - human verification
- - dynamic incident updates
+🏆 **Winner — NextStep Hacks 2026**
 
- ### Mirror  
-  Mirror is a resume Analysis and Revision Tool
-  - Reviews a resume the way an ATS, a recruiter, and a technical hiring manager would, and reports on keyword match, technical credibility, project strength,        and first impression.
-  - Rewrites the resume while keeping the original facts, and shows the original and revised versions side by side.
-  - Interview check that lists the resume claims an interviewer is likely to ask about. 
+[View Project](agni-loop.vercel.app )
 
 ---
 
-## Currently Learning
+### 02. Mirror
 
-* MERN stack development
-* Data Structures & Algorithms
-* Backend development fundamentals
+**Resume Analysis & Revision Tool**
+
+A resume analysis application that evaluates resumes from ATS, recruiter and technical hiring perspectives.
+
+**Key implementations:**
+- Resume evaluation and keyword matching.
+- Technical credibility and project assessment.
+- Resume rewriting while preserving original facts.
+- Original-versus-revised comparison.
+- Interview questions based on resume claims.
+
+**Status:** Frontend and backend working.
+
+[View Repository](https://github.com/gunguncodes/Mirror)
+
+---
+
+### 03. DevPath
+
+**Personalized Career Roadmap Platform for CS Students**
+
+A platform that helps Computer Science students understand their current skill level and identify what they should learn next.
+
+**Key implementations:**
+- Personalized learning roadmaps.
+- Structured milestones and daily missions.
+- Student-focused career preparation interface.
+
+**Built with:** React, Vite, Tailwind CSS.
+
+**Status:** Frontend completed.
+
+[View Project](dev-path-n5tw.vercel.app)
 
 ---
 
-## 2026-27 Goals
+### 04. Event Management Website
 
-* Build **5+ strong portfolio projects**
-* Improve **DSA problem solving**
-* Land a **software development internship**
-* Contribute to **open source**
+A responsive web application for showcasing and managing events such as weddings, celebrations and custom functions.
 
----
+**Key implementations:**
+- Event showcase page.
+- Custom event inquiry form.
+- Responsive user interface.
+- Structured frontend architecture.
 
-
-## Connect with me
-
-LinkedIn: https://www.linkedin.com/in/gungun-kumari-3ab4853ab/
-
-X (Twitter): **@gungun_180**
+[View Repository](https://github.com/gunguncodes/event-management-website)
 
 ---
+
+## `> cat ./currently-learning.txt`
+
+- Data Structures & Algorithms in C++
+- Problem-solving and algorithmic thinking
+- Object-Oriented Programming
+- Core Computer Science fundamentals
+- MERN Stack Development
+- Backend development and database fundamentals
+
+## `> cat ./education.txt`
+
+**Bachelor of Technology — Computer Science & Engineering**
+
+Specialization: Artificial Intelligence & Data Science
+
+Sarala Birla University
+
+## `> cat ./achievements.log`
+
+```text
+[2026] NextStep Hacks — WINNER
+[2026] Independently developed AgniLoop
+```
+
+## `> cat ./2026-27-goals.txt`
+
+- Strengthen DSA and problem-solving skills.
+- Build strong software engineering fundamentals.
+- Develop and deploy practical full-stack applications.
+- Contribute to open-source projects.
+- Secure a Software Development Engineering Internship.
+
+## `> connect --with-me`
+
+[![GitHub](https://img.shields.io/badge/GitHub-gunguncodes-181717?style=for-the-badge&logo=github)](https://github.com/gunguncodes)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gungun-kumari-3ab4853ab/)
+
+[![X](https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x)](https://x.com/gungun_180)
+
+```bash
+$ echo "Always learning. Always building."
+```
+
