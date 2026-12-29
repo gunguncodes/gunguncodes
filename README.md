@@ -165,7 +165,7 @@ A responsive web application designed to showcase events such as weddings, celeb
 **Bachelor of Technology (B.Tech)**
 
 Computer Science & Engineering  
-Specialization: Artificial Intelligence & Data Science
+Specialization: Data Science & Cloud Computing
 
 **Sarala Birla University**
 
