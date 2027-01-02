@@ -74,7 +74,7 @@ AgniLoop is an operational console designed to turn satellite fire alerts into a
 
 **Tech Stack:** React, JavaScript, Vite, Tailwind CSS, React Leaflet, Leaflet.
 
-**Achievement:** 🏆 Winner - NextStep Hacks 2026
+**Achievement:** Winner - NextStep Hacks 2026
 
 [Live Demo](https://agni-loop.vercel.app)
 
